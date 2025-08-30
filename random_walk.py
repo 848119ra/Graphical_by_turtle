@@ -1,0 +1,18 @@
+# The random movement that in each step the turtle goes in a random direction
+# and in each point the distace of walk is the same and has a random color.
+
+from turtle import Turtle
+import random
+
+tim = Turtle()
+
+colors = ["CornflowerBlue", "DarkOrchid", "IndianRed", "DeepSkyBlue", "LightSeaGreen", "wheat", "SlateGray", "SeaGreen"]
+
+directions = [0, 90, 180, 270]
+tim.pensize(5)
+tim.speed(4)
+
+for _ in range(200):
+    tim.color(random.choice(colors))
+    tim.forward(30)
+    tim.setheading(random.choice(directions))
